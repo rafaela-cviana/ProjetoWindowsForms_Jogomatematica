@@ -1,0 +1,20 @@
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.csproj.AssemblyReference.cache
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.Form1.resources
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.Properties.Resources.resources
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.csproj.GenerateResource.cache
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.csproj.CoreCompileInputs.cache
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\bin\Debug\WindowsFormsApp14.exe.config
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\bin\Debug\WindowsFormsApp14.exe
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\bin\Debug\WindowsFormsApp14.pdb
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.exe
+C:\Users\Rafaela\source\repos\WindowsFormsApp14\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.pdb
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\bin\Debug\WindowsFormsApp14.exe.config
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\bin\Debug\WindowsFormsApp14.exe
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\bin\Debug\WindowsFormsApp14.pdb
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.csproj.AssemblyReference.cache
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.Form1.resources
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.Properties.Resources.resources
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.csproj.GenerateResource.cache
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.csproj.CoreCompileInputs.cache
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.exe
+C:\Users\Rafaela\source\repos\Jogo de Matemática - Rafaela Viana\WindowsFormsApp14\obj\Debug\WindowsFormsApp14.pdb
